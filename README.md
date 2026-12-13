@@ -110,4 +110,4 @@ Problèmes et idées : [issues GitHub](https://github.com/Marlboro62/sante-card/
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Marlboro62
+[AGPL-3.0](LICENSE) © 2026 Marlboro62
