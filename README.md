@@ -30,7 +30,6 @@
 # Carte Santé
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/sante-card)](https://github.com/Marlboro62/sante-card/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/sante-card)](LICENSE)
 [![Home Assistant 2024.4+](https://img.shields.io/badge/Home%20Assistant-2024.4%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -61,12 +60,10 @@ Un clic sur une valeur ouvre son historique.
 
 ## Installation
 
-### Avec HACS (recommandé)
+### Avec le Marketplace (recommandé)
 
-1. Dans HACS, cherchez **Carte Santé** et installez-la.
+1. Dans le **Marketplace** de Home Assistant (appelé HACS avant la version 2026.11), cherchez **Carte Santé** et installez-la.
 2. Rechargez la page (Ctrl+F5).
-
-Si la carte n'apparaît pas encore dans la recherche de HACS, ajoutez le dépôt à la main : menu **⋮** → **Dépôts personnalisés**, adresse `https://github.com/Marlboro62/sante-card`, type **Tableau de bord** (Dashboard), puis cherchez **Carte Santé**.
 
 ### Manuellement
 
